@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FlexiDesign & Edits</title>
+
+<style>
+  body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: #f2e9dc; /* soft beige */
+    color: #0d2a33; /* deep navy */
+  }
+
+  header {
+    background: #1f6c78; /* teal */
+    padding: 30px 20px;
+    text-align: center;
+    color: white;
+  }
+
+  header img {
+    height: 120px;
+    margin-bottom: 10px;
+  }
+
+  .container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+
+  h2 {
+    color: #1f6c78;
+    margin-top: 0;
+  }
+
+  .services {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .service-box {
+    background: #e8f3f3;
+    padding: 20px;
+    border-left: 6px solid #1f6c78;
+    border-radius: 10px;
+  }
+
+  .contact-box {
+    margin-top: 30px;
+    padding: 20px;
+    background: #fff7ec;
+    border-radius: 12px;
+    border-left: 6px solid #e3b573;
+  }
+
+  form input, form textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #1f6c78;
+    margin-bottom: 12px;
+    font-size: 15px;
+  }
+
+  form button {
+    padding: 12px;
+    width: 100%;
+    background: #1f6c78;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    font-size: 17px;
+    cursor: pointer;
+  }
+
+  footer {
+    text-align: center;
+    padding: 20px;
+    background: #1f6c78;
+    color: white;
+    margin-top: 40px;
+  }
+
+  /* fade animation */
+  .fade { opacity: 0; animation: fadeIn 1.2s forwards; }
+  @keyframes fadeIn {
+    from {opacity:0; transform: translateY(10px);}
+    to {opacity:1; transform: translateY(0);}
+  }
+
+</style>
+
+</head>
+<body>
+
+<header class="fade">
+  <img src="logo.jpeg" alt="Logo">
+  <h1>FlexiDesign & Edits</h1>
+  <p>Posters • Flyers • PDF Conversion • Typing Services</p>
+</header>
+
+<div class="container fade">
+
+  <h2>About Us</h2>
+  <p>
+    At <strong>FlexiDesign & Edits</strong>, we create professional posters and flyers for individuals
+    and small businesses. We also offer PDF-to-text conversion and typing services at affordable,
+    task‑based prices.
+  </p>
+
+  <h2>What We Do</h2>
+  <div class="services">
+
+    <div class="service-box fade">
+      <h3>Poster Design</h3>
+      <p>Custom, clean and modern poster designs for events and business needs.</p>
+    </div>
+
+    <div class="service-box fade">
+      <h3>Flyer Design</h3>
+      <p>Eye‑catching flyers crafted to increase engagement and reach.</p>
+    </div>
+
+    <div class="service-box fade">
+      <h3>PDF to Text Conversion</h3>
+      <p>Fast and accurate conversion from PDF into editable text formats.</p>
+    </div>
+
+    <div class="service-box fade">
+      <h3>Typing Services</h3>
+      <p>Clean, quick, and well‑formatted typing for assignments and documents.</p>
+    </div>
+
+  </div>
+
+  <div class="contact-box fade">
+    <h2>Contact Us</h2>
+    <p>Email: <strong>flexidesignedits@gmail.com</strong></p>
+
+    <!-- Contact form using FormSubmit (works without opening Gmail) -->
+    <form action="https://formsubmit.co/flexidesignedits@gmail.com" method="POST">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" rows="4" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+
+  </div>
+
+</div>
+
+<footer class="fade">
+  © 2025 FlexiDesign & Edits — All Rights Reserved
+</footer>
+
+</body>
+</html>
